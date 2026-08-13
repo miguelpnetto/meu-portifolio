@@ -1,0 +1,415 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>José Miguel | Desenvolvedor & Analista de Dados</title>
+  <meta name="description" content="Portfólio profissional de José Miguel Pereira Neto - Desenvolvedor de Sistemas e Analista de Dados. Confira meus projetos no GitHub, formação e experiências.">
+
+  <!-- Google Fonts: Inter & Fira Code -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fira+Code:wght@400;600;700&family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+
+  <!-- FontAwesome Icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+  <!-- Stylesheet -->
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+
+  <!-- Header / Navigation Bar -->
+  <header class="header">
+    <div class="container navbar">
+      <a href="#home" class="brand">
+        <span class="code-icon">&gt;_</span>
+        <span>José Miguel</span>
+      </a>
+
+      <nav class="nav-menu" id="nav-menu">
+        <a href="#home" class="nav-link active" data-i18n="nav_home">home</a>
+        <a href="#sobre" class="nav-link" data-i18n="nav_about">sobre</a>
+        <a href="#portifolio" class="nav-link" data-i18n="nav_portfolio">portifólio</a>
+        <a href="#servicos" class="nav-link" data-i18n="nav_services">serviços</a>
+        <a href="#resumo" class="nav-link" data-i18n="nav_resume">resumo</a>
+        <a href="#contato" class="nav-link" data-i18n="nav_contact">contato</a>
+      </nav>
+
+      <div style="display: flex; align-items: center; gap: 0.5rem;">
+        <!-- Language Switcher Button -->
+        <button id="lang-toggle-btn" class="lang-toggle-btn" title="Mudar Idioma / Switch Language">
+          <span style="font-size: 1rem;">🇧🇷</span> <strong>PT</strong> / EN
+        </button>
+
+        <button class="hamburger" aria-label="Abrir menu" id="hamburger-btn">
+          <i class="fa-solid fa-bars"></i>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Hero Section -->
+  <section id="home" class="hero">
+    <div class="container hero-grid">
+      <div class="hero-content">
+        <p class="hero-greeting" data-i18n="hero_greeting">Olá mundo,</p>
+        <h1 class="hero-title">
+          <span data-i18n="hero_title_1">EU SOU UM </span>
+          <span style="color: var(--accent);" data-i18n="hero_title_highlight">PROGRAMADOR</span>
+          <span data-i18n="hero_title_2"> & ANALISTA DE DADOS</span>
+        </h1>
+        <p class="hero-tagline" data-i18n="hero_tagline">Seja bem-vindo ao meu portfólio website</p>
+
+        <a href="#sobre" class="btn-primary">
+          <span data-i18n="hero_cta">Saiba mais sobre mim</span> <i class="fa-solid fa-arrow-down"></i>
+        </a>
+
+        <div class="social-links">
+          <a href="https://github.com/miguelpnetto" target="_blank" rel="noopener noreferrer" class="social-icon" title="GitHub">
+            <i class="fa-brands fa-github"></i>
+          </a>
+          <a href="https://linkedin.com/in/miguelnetto07" target="_blank" rel="noopener noreferrer" class="social-icon" title="LinkedIn">
+            <i class="fa-brands fa-linkedin-in"></i>
+          </a>
+          <a href="mailto:jmiguelpnetto@gmail.com" class="social-icon" title="E-mail Direct">
+            <i class="fa-solid fa-envelope"></i>
+          </a>
+          <a href="https://instagram.com/miguelpnetto/" target="_blank" rel="noopener noreferrer" class="social-icon" title="Instagram">
+            <i class="fa-brands fa-instagram"></i>
+          </a>
+        </div>
+      </div>
+
+      <div class="hero-image-wrapper">
+        <div class="hero-image-card">
+          <img src="assets/hero_illustration.jpg" alt="Ilustração Desenvolvedor" class="hero-img">
+        </div>
+        <div class="floating-badge badge-python">
+          <i class="fa-brands fa-python" style="color: #3776ab;"></i> <span data-i18n="badge_python">Python</span>
+        </div>
+        <div class="floating-badge badge-js">
+          <i class="fa-brands fa-square-js" style="color: #f7df1e;"></i> <span data-i18n="badge_js">JavaScript</span>
+        </div>
+        <div class="floating-badge badge-data">
+          <i class="fa-solid fa-chart-pie" style="color: #f2c811;"></i> <span data-i18n="badge_data">Power BI</span>
+        </div>
+        <div class="floating-badge badge-php">
+          <i class="fa-brands fa-php" style="color: #4F5B93;"></i> <span data-i18n="badge_php">PHP</span>
+        </div>
+        <div class="floating-badge badge-sql">
+          <i class="fa-solid fa-database" style="color: #00758F;"></i> <span data-i18n="badge_SQL">SQL</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- About Section -->
+  <section id="sobre" class="section">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-subtitle" data-i18n="about_subtitle">Conheça-me</span>
+        <h2 class="section-title" data-i18n="about_title">Sobre Mim</h2>
+        <p class="section-description" data-i18n="about_description">Perfil focado em soluções tecnológicas eficientes, análise rigorosa e código limpo.</p>
+      </div>
+
+      <div class="about-card">
+        <div class="about-text">
+          <h3 data-i18n="about_heading">Desenvolvedor de Sistemas & Especialista em Dados</h3>
+          <p data-i18n="about_paragraph_1">
+            Sou estudante de Tecnologia no 3º módulo de <strong>Desenvolvimento de Sistemas no SENAC</strong>, para me ajudar a ingressar no mercado de trabalho, e Pós-Graduado em 
+            <strong>Ciência de Dados e Big Data Analytics</strong> pela Estácio. Tenho como foco aplicar conhecimentos práticos em desenvolvimento de software e análise de dados para gerar resultados reais.
+          </p>
+          <p data-i18n="about_paragraph_2">
+            Possuo sólida base acadêmica em lógica de programação, orientação a objetos, banco de dados e ferramentas visuais de business intelligence como o Power BI.
+          </p>
+          
+          <div class="about-highlights">
+            <div class="highlight-item">
+              <div class="highlight-icon"><i class="fa-solid fa-location-dot"></i></div>
+              <div class="highlight-text">
+                <strong data-i18n="label_location">Localização</strong>
+                <span data-i18n="val_location">Jaboatão, PE</span>
+              </div>
+            </div>
+            <div class="highlight-item">
+              <div class="highlight-icon"><i class="fa-solid fa-graduation-cap"></i></div>
+              <div class="highlight-text">
+                <strong data-i18n="label_education">Formação</strong>
+                <span data-i18n="val_education">Pós em Ciência de Dados / SENAC</span>
+              </div>
+            </div>
+            <div class="highlight-item">
+              <div class="highlight-icon"><i class="fa-solid fa-briefcase"></i></div>
+              <div class="highlight-text">
+                <strong data-i18n="label_availability">Disponibilidade</strong>
+                <span data-i18n="val_availability">Estágio & Oportunidades</span>
+              </div>
+            </div>
+            <div class="highlight-item">
+              <div class="highlight-icon"><i class="fa-solid fa-language"></i></div>
+              <div class="highlight-text">
+                <strong data-i18n="label_languages">Idiomas</strong>
+                <span data-i18n="val_languages">Português & Inglês </span>
+              </div>
+            </div>
+          </div>
+
+          <a href="assets/Curriculo_Miguel.pdf" target="_blank" download class="btn-secondary">
+            <i class="fa-solid fa-file-arrow-down"></i> <span data-i18n="btn_download_cv">Baixar Currículo (PDF)</span>
+          </a>
+        </div>
+
+        <div style="background: var(--bg-body); padding: 2rem; border-radius: var(--radius-md); border: 1px solid var(--border-color);">
+          <h4 style="font-size: 1.1rem; color: var(--text-dark); margin-bottom: 1rem;">
+            <i class="fa-solid fa-code" style="color: var(--accent);"></i> <span data-i18n="skills_heading">Principais Competências</span>
+          </h4>
+          <ul style="display: flex; flex-direction: column; gap: 0.8rem; font-size: 0.95rem;">
+            <li><i class="fa-solid fa-check" style="color: #22c55e; margin-right: 0.5rem;"></i> <span data-i18n="skill_1"><strong>JavaScript (ES6+)</strong> & Lógica de Programação</span></li>
+            <li><i class="fa-solid fa-check" style="color: #22c55e; margin-right: 0.5rem;"></i> <span data-i18n="skill_2"><strong>Python</strong> para Data Science e Automações</span></li>
+            <li><i class="fa-solid fa-check" style="color: #22c55e; margin-right: 0.5rem;"></i> <span data-i18n="skill_3"><strong>Power BI & DAX</strong> (Ciência de Dados & BI)</span></li>
+            <li><i class="fa-solid fa-check" style="color: #22c55e; margin-right: 0.5rem;"></i> <span data-i18n="skill_4"><strong>HTML5 & CSS3</strong> Responsive UI</span></li>
+            <li><i class="fa-solid fa-check" style="color: #22c55e; margin-right: 0.5rem;"></i> <span data-i18n="skill_5"><strong>Redes & Banco de Dados</strong> (SQL)</span></li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Portfolio / Projects Section -->
+  <section id="portifolio" class="section" style="background: #ffffff;">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-subtitle" data-i18n="portfolio_subtitle">Meus Trabalhos</span>
+        <h2 class="section-title" data-i18n="portfolio_title">Portfólio & GitHub</h2>
+        <p class="section-description" data-i18n="portfolio_description">Projetos em destaque sincronizados ao vivo do meu GitHub (<code>github.com/miguelpnetto</code>).</p>
+      </div>
+
+      <!-- Filter Buttons -->
+      <div class="portfolio-filters">
+        <button class="filter-btn active" data-filter="all" data-i18n="filter_all">Todos</button>
+        <button class="filter-btn" data-filter="javascript" data-i18n="filter_js">JavaScript</button>
+        <button class="filter-btn" data-filter="python" data-i18n="filter_python">Python & Dados</button>
+      </div>
+
+      <!-- Projects Grid (Loaded via JS) -->
+      <div class="projects-grid" id="github-projects-grid">
+        <!-- Dynamic Cards Inserted Here -->
+      </div>
+    </div>
+  </section>
+
+  <!-- Services Section -->
+  <section id="servicos" class="section">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-subtitle" data-i18n="services_subtitle">O Que Faço</span>
+        <h2 class="section-title" data-i18n="services_title">Serviços & Especialidades</h2>
+        <p class="section-description" data-i18n="services_description">Soluções que posso agregar para sua equipe ou projeto.</p>
+      </div>
+
+      <div class="services-grid">
+        <div class="service-card">
+          <div class="service-icon"><i class="fa-solid fa-laptop-code"></i></div>
+          <h3 class="service-title" data-i18n="service_1_title">Desenvolvimento Web</h3>
+          <p class="service-desc" data-i18n="service_1_desc">Criação de páginas e sistemas web responsivos utilizando HTML5, CSS3, JavaScript e integração com APIs REST.</p>
+        </div>
+
+        <div class="service-card">
+          <div class="service-icon"><i class="fa-solid fa-chart-line"></i></div>
+          <h3 class="service-title" data-i18n="service_2_title">Ciência & Análise de Dados</h3>
+          <p class="service-desc" data-i18n="service_2_desc">Tratamento de dados, construção de dashboards estratégicos em Power BI, consultas SQL e fórmulas DAX.</p>
+        </div>
+
+        <div class="service-card">
+          <div class="service-icon"><i class="fa-brands fa-python"></i></div>
+          <h3 class="service-title" data-i18n="service_3_title">Automação & Python</h3>
+          <p class="service-desc" data-i18n="service_3_desc">Desenvolvimento de scripts Python para automação de tarefas repetitivas, extração e análise estatística.</p>
+        </div>
+
+        <div class="service-card">
+          <div class="service-icon"><i class="fa-solid fa-network-wired"></i></div>
+          <h3 class="service-title" data-i18n="service_4_title">Redes & Suporte Técnico</h3>
+          <p class="service-desc" data-i18n="service_4_desc">Experiência em manutenção de hardware, administração de banco de dados e suporte a infraestruturas de rede.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Resume Section -->
+  <section id="resumo" class="section" style="background: #ffffff;">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-subtitle" data-i18n="resume_subtitle">Trajetória</span>
+        <h2 class="section-title" data-i18n="resume_title">Resumo Acadêmico & Profissional</h2>
+        <p class="section-description" data-i18n="resume_description">Histórico de estudos, graduações e experiências de mercado.</p>
+      </div>
+
+      <div class="resume-grid">
+        <!-- Education Column -->
+        <div>
+          <h3 class="resume-column-title"><i class="fa-solid fa-graduation-cap" style="color: var(--accent);"></i> <span data-i18n="col_education">Educação & Cursos</span></h3>
+          <div class="timeline">
+            <div class="timeline-item">
+              <span class="timeline-date" data-i18n="edu_1_date">EM ANDAMENTO (Previsão: Dez/2027)</span>
+              <h4 class="timeline-title" data-i18n="edu_1_title">Técnico em Desenvolvimento de Sistemas</h4>
+              <p class="timeline-institution" data-i18n="edu_1_inst">SENAC EAD (3º Módulo)</p>
+              <p class="timeline-desc" data-i18n="edu_1_desc">Foco em desenvolvimento de software, projetos focados no mercado de trabalho e noção de negócios.</p>
+            </div>
+
+            <div class="timeline-item">
+              <span class="timeline-date" data-i18n="edu_2_date">FEV/2022 – JUL/2023</span>
+              <h4 class="timeline-title" data-i18n="edu_2_title">Pós-Graduação em Ciência de Dados e Big Data Analytics</h4>
+              <p class="timeline-institution" data-i18n="edu_2_inst">Faculdade Estácio (Digital)</p>
+              <p class="timeline-desc" data-i18n="edu_2_desc">Especialização em mineração de dados, visualização de dados, estatística aplicada e ecossistema Big Data.</p>
+            </div>
+
+            <div class="timeline-item">
+              <span class="timeline-date" data-i18n="edu_3_date">FEV/2019 – DEZ/2021</span>
+              <h4 class="timeline-title" data-i18n="edu_3_title">Graduação em Análise e Desenvolvimento de Sistemas</h4>
+              <p class="timeline-institution" data-i18n="edu_3_inst">Unibratec / Estácio, Recife</p>
+              <p class="timeline-desc" data-i18n="edu_3_desc">Formação superior com sólida base em análise de requisitos, sistemas orientados a objetos e banco de dados.</p>
+            </div>
+
+            <div class="timeline-item">
+              <span class="timeline-date" data-i18n="edu_4_date">FEV/2014 – DEZ/2017</span>
+              <h4 class="timeline-title" data-i18n="edu_4_title">Técnico em Informática para Internet</h4>
+              <p class="timeline-institution" data-i18n="edu_4_inst">Unibratec, Recife</p>
+              <p class="timeline-desc" data-i18n="edu_4_desc">Conceitos fundamentais de tecnologia web, redes de computadores e desenvolvimento de sites.</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Experience Column -->
+        <div>
+          <h3 class="resume-column-title"><i class="fa-solid fa-briefcase" style="color: var(--accent);"></i> <span data-i18n="col_experience">Experiência & Atividades</span></h3>
+          <div class="timeline">
+            <div class="timeline-item">
+              <span class="timeline-date" data-i18n="exp_1_date">FEV/2015 – OUT/2016</span>
+              <h4 class="timeline-title" data-i18n="exp_1_title">Gerente de Rede</h4>
+              <p class="timeline-institution" data-i18n="exp_1_inst">Agência do Trabalhador, Jaboatão dos Guararapes</p>
+              <p class="timeline-desc" data-i18n="exp_1_desc">Responsável pela manutenção preventiva e corretiva de hardware, administração do banco de dados local e manutenção da rede interna.</p>
+            </div>
+
+            <div class="timeline-item">
+              <span class="timeline-date" data-i18n="exp_2_date">PROJETO PRÁTICO</span>
+              <h4 class="timeline-title" data-i18n="exp_2_title">Desenvolvedor de Projetos Práticos</h4>
+              <p class="timeline-institution" data-i18n="exp_2_inst">SENAI Areias & Bootcamps em Python/Data Science</p>
+              <p class="timeline-desc" data-i18n="exp_2_desc">Desenvolvimento do projeto <code>Ateli-MB-criative</code> em JavaScript e participação ativa em imersões práticas de Python e análise preditiva.</p>
+            </div>
+
+            <div class="timeline-item">
+              <span class="timeline-date" data-i18n="exp_3_date">IDIOMAS</span>
+              <h4 class="timeline-title" data-i18n="exp_3_title">Aperfeiçoamento em Inglês</h4>
+              <p class="timeline-institution" data-i18n="exp_3_inst">PROLINFO / UPE - POLI, Recife</p>
+              <p class="timeline-desc" data-i18n="exp_3_desc">Desenvolvimento contínuo de proficiência no idioma inglês voltado para leitura técnica e documentações.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact Section -->
+  <section id="contato" class="section">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-subtitle" data-i18n="contact_subtitle">Entre em Contato</span>
+        <h2 class="section-title" data-i18n="contact_title">Vamos Conversar?</h2>
+        <p class="section-description" data-i18n="contact_description">Estou disponível para novas oportunidades de estágio, projetos e networking.</p>
+      </div>
+
+      <div class="contact-grid">
+        <div class="contact-info-list">
+          <div class="contact-info-item">
+            <div class="contact-icon-box"><i class="fa-solid fa-phone"></i></div>
+            <div class="contact-info-text">
+              <strong data-i18n="contact_phone_label">Telefone / WhatsApp</strong>
+              <a href="https://wa.me/5581971103796" target="_blank">(81) 97110-3796</a>
+            </div>
+          </div>
+
+          <div class="contact-info-item">
+            <div class="contact-icon-box"><i class="fa-solid fa-envelope"></i></div>
+            <div class="contact-info-text">
+              <strong data-i18n="contact_email_label">E-mail Direct</strong>
+              <a href="mailto:jmiguelpnetto@gmail.com">jmiguelpnetto@gmail.com</a>
+            </div>
+          </div>
+
+          <div class="contact-info-item">
+            <div class="contact-icon-box"><i class="fa-brands fa-linkedin-in"></i></div>
+            <div class="contact-info-text">
+              <strong data-i18n="contact_linkedin_label">LinkedIn</strong>
+              <a href="https://linkedin.com/in/miguelnetto07" target="_blank">linkedin.com/in/miguelnetto07</a>
+            </div>
+          </div>
+
+          <div class="contact-info-item">
+            <div class="contact-icon-box"><i class="fa-brands fa-github"></i></div>
+            <div class="contact-info-text">
+              <strong data-i18n="contact_github_label">GitHub</strong>
+              <a href="https://github.com/miguelpnetto" target="_blank">github.com/miguelpnetto</a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Contact Form -->
+        <form class="contact-form" id="contact-form" action="https://formsubmit.co/jmiguelpnetto@gmail.com" method="POST">
+          <div class="form-group">
+            <label class="form-label" for="name" data-i18n="form_name_label">Seu Nome</label>
+            <input type="text" id="name" name="name" class="form-input" data-i18n-ph="form_name_ph" placeholder="Digite seu nome completo" required>
+          </div>
+
+          <div class="form-group">
+            <label class="form-label" for="email" data-i18n="form_email_label">Seu E-mail</label>
+            <input type="email" id="email" name="email" class="form-input" data-i18n-ph="form_email_ph" placeholder="seuemail@exemplo.com" required>
+          </div>
+
+          <div class="form-group">
+            <label class="form-label" for="subject" data-i18n="form_subject_label">Assunto</label>
+            <input type="text" id="subject" name="_subject" class="form-input" data-i18n-ph="form_subject_ph" placeholder="Oportunidade de Estágio / Projeto / Contato" required>
+          </div>
+
+          <div class="form-group">
+            <label class="form-label" for="message" data-i18n="form_message_label">Mensagem</label>
+            <textarea id="message" name="message" class="form-textarea" data-i18n-ph="form_message_ph" placeholder="Escreva sua mensagem aqui..." required></textarea>
+          </div>
+
+          <button type="submit" class="btn-primary" style="width: 100%;">
+            <span data-i18n="form_submit_btn">Enviar Mensagem</span> <i class="fa-solid fa-paper-plane"></i>
+          </button>
+
+          <div class="form-alert" id="form-alert"></div>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-content">
+        <div class="footer-brand">&gt;_ José Miguel Pereira Neto</div>
+        <div class="social-links" style="margin-top: 0;">
+          <a href="https://github.com/miguelpnetto" target="_blank" class="social-icon"><i class="fa-brands fa-github"></i></a>
+          <a href="https://linkedin.com/in/miguelnetto07" target="_blank" class="social-icon"><i class="fa-brands fa-linkedin-in"></i></a>
+          <a href="mailto:jmiguelpnetto@gmail.com" class="social-icon"><i class="fa-solid fa-envelope"></i></a>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <p data-i18n="footer_rights">&copy; 2026 José Miguel. Todos os direitos reservados.</p>
+        <a href="#home" class="back-to-top" title="Voltar ao topo">
+          <i class="fa-solid fa-chevron-up"></i>
+        </a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Scripts -->
+  <script src="js/i18n.js"></script>
+  <script src="js/github.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>
